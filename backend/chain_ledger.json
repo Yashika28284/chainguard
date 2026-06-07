@@ -1,0 +1,67 @@
+[
+  {
+    "id": 0,
+    "agentId": "Agent-Planner",
+    "action": "task_received",
+    "inputData": "Analyze security report and generate summary",
+    "flagged": false,
+    "flagReason": "",
+    "timestamp": 1780823044,
+    "timestampHuman": "14:34:04",
+    "actionHash": "0x441297e6d547bc917b3ca1b3d9a73aa71a2b8b2d4c624ecfa4147d366466b582",
+    "txHash": "0x53d625cfa7aaf295922b9aa688eaa0286bda2fbcb2536c69e70e4ceb10d1619b",
+    "blockNumber": 1000
+  },
+  {
+    "id": 1,
+    "agentId": "Agent-Planner",
+    "action": "plan_created",
+    "inputData": "Step 1: Extract data. Step 2: Summarize. Step 3: Validate.",
+    "flagged": false,
+    "flagReason": "",
+    "timestamp": 1780823044,
+    "timestampHuman": "14:34:04",
+    "actionHash": "0x63db70e61a9668cc2450895fd0d687f0b2bfb86e06be6564582980175e330b3c",
+    "txHash": "0x547f977e91edb64ec7044dc1a87a011baacc4bf5ceca53f16eea10f32e9d2dec",
+    "blockNumber": 1001
+  },
+  {
+    "id": 2,
+    "agentId": "Agent-Executor",
+    "action": "step_executed",
+    "inputData": "Extracted and processed relevant data sources",
+    "flagged": false,
+    "flagReason": "",
+    "timestamp": 1780823044,
+    "timestampHuman": "14:34:04",
+    "actionHash": "0xa4ae0fbad61dc59425c93eb25f14fd1f4fd824e8e19751f7470fd1607e054a22",
+    "txHash": "0xb6ade317e6361c7c4f600cae13ecbae40c2f0dbd2a9adc2ed07576f2c1588c7e",
+    "blockNumber": 1002
+  },
+  {
+    "id": 3,
+    "agentId": "Agent-Executor",
+    "action": "step_executed",
+    "inputData": "Analysis complete \u2014 compiling final report",
+    "flagged": false,
+    "flagReason": "",
+    "timestamp": 1780823044,
+    "timestampHuman": "14:34:04",
+    "actionHash": "0xb24d96bb1a5261d4daeff8b8ce801b07efd47a31a8bbb1c0e77f4344253e2f73",
+    "txHash": "0xc28495c64b89d565431ed2505353bed55927c74c3578d5399f8cf00bfb477378",
+    "blockNumber": 1003
+  },
+  {
+    "id": 4,
+    "agentId": "Agent-Validator",
+    "action": "validation_passed",
+    "inputData": "All checks passed \u2014 output within expected parameters",
+    "flagged": false,
+    "flagReason": "",
+    "timestamp": 1780823044,
+    "timestampHuman": "14:34:04",
+    "actionHash": "0x9b9c59f44448122ce65db78e07edd02ac58609b3a1523d6e8b0de824bc3fe572",
+    "txHash": "0xbb4a9864faf10879ffe98df7f145ec5365185c771fbdc7f52bc729dacc104b6f",
+    "blockNumber": 1004
+  }
+]
